@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>lesson 17g rangga</title>
+<style>
+*{ box-sizing: border-box; }
+body{ margin:0; font-family: Arial, sans-serif; }
+
+.yt-layout{
+  max-width: 850px;
+  margin: 20px auto;
+}
+
+.yt-player{
+  width: 100%;
+  height: 450px;
+  background-color: black;
+}
+
+.yt-title{
+  font-size: 20px;
+  margin: 15px 0 5px;
+}
+
+.yt-info-row{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 15px;
+}
+
+.yt-channel{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.yt-avatar{
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+
+.yt-subscribe{
+  background-color: black;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 18px;
+  margin-left: 15px;
+}
+
+.yt-actions{
+  display: flex;
+  gap: 15px;
+  color: #333;
+}
+
+.yt-description{
+  background-color: #f2f2f2;
+  border-radius: 10px;
+  padding: 12px 15px;
+  margin: 15px 0;
+  font-size: 14px;
+}
+
+.yt-comments-title{
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.comment{
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.comment-avatar{
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+}
+
+.comment-name{
+  font-size: 13px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.comment-text{
+  margin: 3px 0;
+}
+</style>
+</head>
+<body>
+
+<div class="yt-layout">
+
+  <div class="yt-player"></div>
+
+  <h1 class="yt-title">PAIN VS NARUTO MENANG MANA YAK??</h1>
+
+  <div class="yt-info-row">
+    <div class="yt-channel">
+      <img class="yt-avatar" src="naruto.jpg" alt="">
+      <div>
+        <p style="margin:0; font-weight:bold;">RANGGA GANTENG</p>
+        <p style="margin:0; font-size:13px; color:gray;">15M subscribers</p>
+      </div>
+      <button class="yt-subscribe">Subscribe</button>
+    </div>
+    <div class="yt-actions">
+      <span>👍 24K</span>
+      <span>👎</span>
+      <span>↗ Share</span>
+    </div>
+  </div>
+
+  <div class="yt-description">
+    <p style="margin:0;"><b>3.4M views &middot; 6 months ago</b></p>
+    <p>PERTARUNGAN PAIN VS NARUTO</p>
+  </div>
+
+  <p class="yt-comments-title">142 Comments</p>
+
+  <div class="comment">
+    <img class="comment-avatar" src="naruto.jpg" alt="">
+    <div>
+      <p class="comment-name">Oliver Cat</p>
+      <p class="comment-text">Videonya keren banget bang🤩</p>
+    </div>
+  </div>
+
+  <div class="comment">
+    <img class="comment-avatar" src="naruto.jpg" alt="">
+    <div>
+      <p class="comment-name">Markiplier</p>
+      <p class="comment-text">ganteng banget naruto😍</p>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>

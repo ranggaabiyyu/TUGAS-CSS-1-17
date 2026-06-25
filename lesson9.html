@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>lesson 9 rangga</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background-color: white;
+    }
+
+    div {
+      margin-bottom: 20px;
+    }
+
+    /* 9a */
+    .kotak-merah {
+      width: 70px;
+      height: 70px;
+      background-color: red;
+    }
+
+    /* 9b */
+    .lingkaran-hijau {
+      width: 70px;
+      height: 70px;
+      background-color: green;
+      border-radius: 50%;
+    }
+
+    /* 9c */
+    .survei {
+      border: 1px solid black;
+      padding: 10px;
+      width: 200px;
+    }
+
+    /* 9d */
+    .youtube {
+      background-color: darkslategray;
+      color: white;
+      padding: 12px;
+      width: 280px;
+    }
+
+    .youtube .judul {
+      font-weight: bold;
+      margin: 0 0 5px;
+    }
+
+    .youtube .sub {
+      font-size: 12px;
+      color: silver;
+      margin: 0;
+    }
+
+    /* 9e */
+    .twitter-box {
+      border: 1px solid lightgray;
+      padding: 10px;
+      width: 300px;
+      box-shadow: 3px 3px 6px lightgray;
+    }
+
+    .twitter-box .baris-tweet {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .twitter-box .foto-kecil {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+    }
+
+    .twitter-box input {
+      border: none;
+      outline: none;
+      width: 180px;
+      font-size: 14px;
+    }
+
+    .twitter-box button {
+      background-color: dodgerblue;
+      color: white;
+      border: none;
+      padding: 5px 12px;
+      border-radius: 12px;
+      cursor: pointer;
+      float: right;
+    }
+
+    .twitter-box hr {
+      margin: 8px 0;
+      border: none;
+      border-top: 1px solid whitesmoke;
+    }
+
+    /* 9f */
+    .kartu {
+      display: inline-block;
+      vertical-align: top;
+      border: 1px solid lightgray;
+      padding: 10px;
+      width: 110px;
+      text-align: center;
+      margin-right: 8px;
+    }
+
+    .kartu img {
+      width: 90px;
+      height: 90px;
+    }
+
+    .kartu h4 {
+      margin: 6px 0 2px;
+      font-size: 13px;
+    }
+
+    .kartu p {
+      font-size: 11px;
+      color: gray;
+      margin: 0 0 6px;
+    }
+
+    .kartu button {
+      background-color: royalblue;
+      color: white;
+      border: none;
+      padding: 4px 10px;
+      cursor: pointer;
+      width: 100%;
+      font-size: 12px;
+    }
+
+    /* 9h */
+    .google-box {
+      text-align: center;
+      padding: 30px 0;
+    }
+
+    .google-box .logo {
+      font-size: 50px;
+      font-weight: bold;
+    }
+
+    .google-box .logo .b { color: cornflowerblue; }
+    .google-box .logo .r { color: tomato; }
+    .google-box .logo .y { color: gold; }
+    .google-box .logo .g { color: mediumseagreen; }
+
+    .google-box input {
+      display: inline-block;
+      border: 1px solid lightgray;
+      border-radius: 20px;
+      padding: 8px 16px;
+      width: 400px;
+      font-size: 14px;
+      outline: none;
+      margin-top: 12px;
+    }
+
+    .google-box .tombol-area {
+      margin-top: 12px;
+    }
+
+    .google-box button {
+      background-color: whitesmoke;
+      border: 1px solid lightgray;
+      padding: 8px 14px;
+      font-size: 13px;
+      cursor: pointer;
+      margin: 0 3px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 9a -->
+  <div class="kotak-merah"></div>
+
+  <!-- 9b -->
+  <div class="lingkaran-hijau"></div>
+
+  <!-- 9c -->
+  <div class="survei">
+    <p>Satisfied with our service?</p>
+    <button>Yes</button>
+    <button>No</button>
+  </div>
+
+  <!-- 9d -->
+  <div class="youtube">
+    <p class="judul">Install YouTube Music</p>
+    <p class="sub">Add YouTube Music to your desktop for quick and easy access</p>
+  </div>
+
+  <!-- 9e -->
+  <div class="twitter-box">
+    <div class="baris-tweet">
+      <img class="foto-kecil" src="zoro.jpg" alt="Profil">
+      <input type="text" placeholder="What's happening?">
+      <button>Tweet</button>
+    </div>
+    <hr>
+  </div>
+
+  <!-- 9f -->
+  <div>
+    <div class="kartu">
+        <img src="zoro.jpg" alt="Zoro">
+        <h4>Oliver</h4>
+        <p>2 mutual friends</p>
+        <button>Add Friend</button>
+    </div>
+    <div class="kartu">
+        <img src="zoro.jpg" alt="Zoro">
+        <h4>Mimi</h4>
+        <p>3 mutual friends</p>
+        <button>Add Friend</button>
+    </div>
+    <div class="kartu">
+        <img src="zoro.jpg" alt="Zoro">
+        <h4>Rex</h4>
+        <p>4 mutual friends</p>
+        <button>Add Friend</button>
+    </div>
+  </div>
+
+  <!-- 9h -->
+  <div class="google-box">
+    <div class="logo">
+      <span class="b">G</span><span class="r">o</span><span class="y">o</span><span class="b">g</span><span class="g">l</span><span class="r">e</span>
+    </div>
+    <div>
+      <input type="text" placeholder="Search Google or type a URL">
+    </div>
+    <div class="tombol-area">
+      <button>Google Search</button>
+      <button>I'm Feeling Lucky</button>
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>lesson 17e rangga</title>
+<style>
+*{ box-sizing: border-box; }
+body{ margin:0; font-family: Arial, sans-serif; background-color: #f0f2f5; }
+
+.fb-header{
+  background-color: #1877f2;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+}
+
+.fb-search{
+  border-radius: 20px;
+  border: none;
+  padding: 6px 15px;
+}
+
+.fb-icons{
+  display: flex;
+  gap: 15px;
+  font-size: 18px;
+}
+
+.fb-layout{
+  display: flex;
+  max-width: 1000px;
+  margin: 20px auto;
+  gap: 20px;
+}
+
+.fb-sidebar{
+  width: 220px;
+}
+
+.fb-sidebar-item{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.fb-sidebar-item:hover{
+  background-color: #e4e6eb;
+}
+
+.fb-feed{
+  flex: 1;
+}
+
+.fb-post{
+  background-color: white;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 15px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.15);
+}
+
+.fb-post-top{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.fb-avatar{
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.fb-post-img{
+  width: 100%;
+  height: 250px;
+  background-color: #ccc;
+  margin-top: 10px;
+}
+
+.fb-post-actions{
+  display: flex;
+  justify-content: space-around;
+  border-top: 1px solid #e0e0e0;
+  margin-top: 10px;
+  padding-top: 10px;
+  color: gray;
+}
+
+.fb-contacts{
+  width: 200px;
+}
+
+.fb-contact-item{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+}
+</style>
+</head>
+<body>
+
+<div class="fb-header">
+  <b>facebook</b>
+  <input class="fb-search" type="text" placeholder="Search Facebook">
+  <div class="fb-icons">
+    <span>🏠</span>
+    <span>👥</span>
+    <span>🔔</span>
+  </div>
+</div>
+
+<div class="fb-layout">
+
+  <div class="fb-sidebar">
+    <div class="fb-sidebar-item">👤 rangga abo</div>
+    <div class="fb-sidebar-item">👨‍👩‍👧 Friends</div>
+    <div class="fb-sidebar-item">📷 Photos</div>
+    <div class="fb-sidebar-item">🎥 Watch</div>
+    <div class="fb-sidebar-item">🛒 Marketplace</div>
+  </div>
+
+  <div class="fb-feed">
+    <div class="fb-post">
+      <div class="fb-post-top">
+        <img class="fb-avatar" src="naruto.jpg" alt="">
+        <div>
+          <b>rangga abo</b>
+          <p style="margin:0; color:gray; font-size:13px;">2 hours ago</p>
+        </div>
+      </div>
+      <p>Lagi belajar bikin clone Facebook pake HTML & CSS, lumayan seru juga tapi susah juga😫</p>
+      <div class="fb-post-img"></div>
+      <div class="fb-post-actions">
+        <span>👍 Like</span>
+        <span>💬 Comment</span>
+        <span>↗ Share</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="fb-contacts">
+    <b>Contacts</b>
+    <div class="fb-contact-item"><img class="fb-avatar" src="naruto.jpg" alt=""> Markiplier</div>
+    <div class="fb-contact-item"><img class="fb-avatar" src="naruto.jpg" alt=""> MKBHD</div>
+  </div>
+
+</div>
+
+</body>
+</html>

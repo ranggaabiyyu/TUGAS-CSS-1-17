@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title> lesson 17d rangga</title>
+<style>
+*{ box-sizing: border-box; }
+body{ margin:0; font-family: Arial, sans-serif; background-color: #f5f8fa; }
+
+.tw-layout{
+  display: flex;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* sidebar kiri */
+.tw-sidebar{
+  width: 220px;
+  padding: 20px 10px;
+}
+
+.tw-logo{
+  font-size: 28px;
+  margin-bottom: 20px;
+  padding-left: 10px;
+}
+
+.tw-nav-item{
+  padding: 12px 10px;
+  font-size: 18px;
+  border-radius: 30px;
+}
+
+.tw-nav-item:hover{
+  background-color: #e8f5fd;
+}
+
+/* konten tengah */
+.tw-feed{
+  flex: 1;
+  background-color: white;
+  border-left: 1px solid #e1e8ed;
+  border-right: 1px solid #e1e8ed;
+}
+
+.tw-feed-header{
+  padding: 15px;
+  font-weight: bold;
+  font-size: 18px;
+  border-bottom: 1px solid #e1e8ed;
+}
+
+.tweet{
+  display: flex;
+  gap: 10px;
+  padding: 15px;
+  border-bottom: 1px solid #e1e8ed;
+}
+
+.tw-avatar{
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+
+.tw-name{
+  font-weight: bold;
+}
+
+.tw-handle{
+  color: gray;
+}
+
+.tw-text{
+  margin: 5px 0;
+}
+
+.tw-actions{
+  display: flex;
+  gap: 40px;
+  color: gray;
+  font-size: 14px;
+}
+</style>
+</head>
+<body>
+
+<div class="tw-layout">
+
+  <div class="tw-sidebar">
+    <div class="tw-logo">𝕏</div>
+    <div class="tw-nav-item">🏠 Home</div>
+    <div class="tw-nav-item">🔍 Explore</div>
+    <div class="tw-nav-item">🔔 Notifications</div>
+    <div class="tw-nav-item">✉️ Messages</div>
+    <div class="tw-nav-item">👤 Profile</div>
+  </div>
+
+  <div class="tw-feed">
+    <div class="tw-feed-header">Home</div>
+
+    <div class="tweet">
+      <img class="tw-avatar" src="naruto.jpg" alt="">
+      <div>
+        <span class="tw-name">supersimple.dev</span>
+        <span class="tw-handle">@SuperSimpleDev</span>
+        <p class="tw-text">What is backend web development? A complete overview. New video is up!</p>
+        <div class="tw-actions">
+          <span>💬 12</span>
+          <span>🔁 30</span>
+          <span>❤️ 102</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="tweet">
+      <img class="tw-avatar" src="naruto.jpg" alt="">
+      <div>
+        <span class="tw-name">PPLG MANTAP</span>
+        <span class="tw-handle">@ranggaabo</span>
+        <p class="tw-text">Belajar CSS itu sebenernya gampang gampang tapi susah, asal sabar pasti bisa.</p>
+        <div class="tw-actions">
+          <span>💬 5</span>
+          <span>🔁 8</span>
+          <span>❤️ 40</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>

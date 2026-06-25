@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>lesson 15e dan 15f rangga</title>
+
+<style>
+body{
+  padding: 20px;
+}
+
+/* soal 15e, kartu baju + label diskon */
+.kartu1{
+  position: relative;
+  display: inline-block;
+}
+
+.kartu1 img{
+  display: block;
+  width: 220px;
+}
+
+.diskon{
+  position: absolute;
+  top: 0;
+  right: 0;
+  background-color: black;
+  color: white;
+  padding: 4px 8px;
+  font-size: 12px;
+}
+
+/* soal 15f, tombol add to cart */
+.kartu2{
+  position: relative;
+  display: inline-block;
+  background-color: white;
+}
+
+.kartu2 img{
+  display: block;
+  width: 220px;
+}
+
+.footer-cart{
+  padding: 10px;
+  text-align: center;
+}
+
+.btn-cart{
+  border: 1px solid gray;
+  background-color: white;
+  padding: 6px 18px;
+}
+</style>
+</head>
+
+<body>
+
+    <div class="kartu1">
+      <img src="baju.jpg" alt="baju">
+      <div class="diskon">20% OFF</div>
+    </div>
+
+    <div class="kartu2">
+      <img src="baju.jpg" alt="baju">
+      <div class="diskon">20% OFF</div>
+      <div class="footer-cart">
+        <button class="btn-cart">Add to Cart</button>
+      </div>
+    </div>
+
+</body>
+</html>

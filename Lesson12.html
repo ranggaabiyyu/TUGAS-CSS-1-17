@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lesson 12</title>
+</head>
+
+<style>
+ /*12A.*/
+.flex-box-a {
+  display: flex;
+}
+
+.item1 {
+  background-color: lightblue;
+  height: 30px;
+  width: 200px;
+}
+
+.item2 {
+  background-color: lightpink;
+  height: 30px;
+  width: 75px;
+}
+
+/*12B*/
+.flex-box {
+  display: flex;
+  align-items: center; 
+}
+
+.a1 {
+  background-color: lightblue;
+  height: 30px;
+  width: 50px; 
+}
+
+.a2 {
+  background-color: pink;
+  height: 30px;
+  flex: 1;
+}
+
+.a3 {
+  background-color: lightblue;
+  height: 30px;
+  width: 75px; 
+}
+
+/*12C*/
+.flex-12c {
+  display: flex;
+  justify-content: space-between;
+}
+
+.flex-12c .item {
+  background-color: lightpink;
+  height: 30px;
+}
+
+/*12D.*/
+.flex-12d {
+  display: flex;
+  height: 50px;
+  border: 1px solid gray;
+  
+
+  justify-content: space-between; 
+  
+  align-items: center; 
+}
+
+.flex-12d .item {
+  background-color: lightpink;
+}
+
+/*12E.*/
+.sidebar { width: 200px; border: 1px solid gray; padding: 10px; border-radius: 5px; }
+.menu-item {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  margin-bottom: 10px;
+}
+.badge {
+  background-color: rgb(29, 155, 240);
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+/*12F*/
+.home-text {
+  color: white;
+}
+
+.header {
+  display: flex;
+  background-color: rebeccapurple;
+  padding: 10px;
+  align-items: center;
+  max-width: 600px;       
+  margin: 0 auto;         
+  border-radius: 8px;     
+}
+.search-bar {
+  flex: 1;
+  margin: 0 15px;
+  border-radius: 15px;
+  border: none;
+  padding: 5px 15px;
+}
+.download-btn {
+  background: none;
+  border: 1px solid white;
+  color: white;
+  padding: 5px 15px;
+}
+
+/*12G*/
+
+
+.card {
+  display: flex;             
+  align-items: center;      
+  background-color: white;
+  padding: 15px;
+  width: 400px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  border-radius: 8px;
+}
+
+
+.profile-pic {
+  width: 60px;
+  height: 60px;
+  border-radius: 30px;       
+  object-fit: cover;
+  margin-right: 15px;
+}
+
+
+.info-container {
+  display: flex;
+  flex-direction: column;    
+  flex: 1;                  
+}
+
+
+.name { font-weight: bold; margin: 0;}
+.username { color: gray; margin: 2px 0; }
+.stats { color: lightgray; font-size: 14px; margin: 0; }
+
+
+.follow-button {
+  background-color: #4A90E2;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+</style>
+
+<body>
+ <section>
+
+    <b><p>12a</p></b>
+  <div class="flex-box-a">
+      <div class="item1">200px</div>
+      <div class="item2">75px</div>
+  </div>
+</section>
+
+<br>
+
+<section>
+  <b><p>12b</p></b>
+  <div class="flex-box"> 
+    <div class="a1">Item 1</div>
+    <div class="a2">Item 2</div>
+    <div class="a3">Item 3</div>
+  </div>
+</section>
+
+<br>
+
+<section>
+  <b><p>12c.</p></b>
+  <div class="flex-12c">
+    <div class="item">item1</div>
+    <div class="item">item2</div>
+    <div class="item">item3</div>
+    <div class="item">item4</div>
+  </div>
+</section>
+
+<br>
+
+<section>
+  <b><p>12d.</p></b>
+  <div class="flex-12d">
+    <div class="item">item1</div>
+    <div class="item">item2</div>
+  </div>
+</section>
+
+<br>
+
+<section>
+
+  <b><p>12e.</p></b>
+  <div class="sidebar">
+  <div class="menu-item">
+        <span>Home</span>
+        <div class="badge">14</div>
+  </div>
+
+  <div class="menu-item">
+        <span>Notifications</span>
+        <div class="badge">3</div>
+  </div>
+  <div class="menu-item">
+        <span>Messages</span>
+        <div class="badge">5</div>
+  </div>
+</div>
+</section>
+
+<br>
+
+  <b><p>12f</p></b>
+<section>
+    <div class="header">
+    <div class="home-text">Home</div>
+    <input class="search-bar" type="text" placeholder="Search">
+    <button class="download-btn">Download</button>
+</div>
+</section>
+
+<br>
+
+ <b><p>12g</p></b>
+<section>
+  <div class="card">
+  <img class="profile-pic" src="killua.jpg" alt="Killua">
+
+  <div class="info-container">
+    <p class="name">Killua</p>
+    <p class="username">hunter x hunter</p>
+    <p class="stats">keren</p>
+  </div>
+
+  <button class="follow-button">Follow</button>
+</div>
+
+</section>
+
+<section>
+  <div class="card">
+  <img class="profile-pic" src="killua.jpg" alt="Killua">
+
+  <div class="info-container">
+    <p class="name">Killua</p>
+    <p class="username">hunter x hunter</p>
+    <p class="stats">keren</p>
+  </div>
+
+  <button class="follow-button">Follow</button>
+</div>
+
+</section>
+
+<section>
+  <div class="card">
+  <img class="profile-pic" src="killua.jpg" alt="Killua">
+
+  <div class="info-container">
+    <p class="name">Killua</p>
+    <p class="username">hunter x hunter</p>
+    <p class="stats">keren</p>
+  </div>
+
+  <button class="follow-button">Follow</button>
+</div>
+
+</section>
+
+
+
+
+  
+</body>
+</html>

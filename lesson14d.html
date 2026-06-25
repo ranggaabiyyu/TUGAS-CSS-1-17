@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Lesson 14d rangga</title>
+<style>
+body {
+  height: 3000px;
+}
+
+/*lanjutan 14b*/
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 100px;
+  height: 100%;
+  background-color: green;
+  color: white;
+}
+
+/*14d*/
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal {
+  background-color: white;
+  width: 300px;
+  padding: 20px;
+}
+
+.modal button {
+  margin-top: 10px;
+}
+</style>
+</head>
+<body>
+
+<div class="sidebar">right sidebar</div>
+
+<div class="overlay">
+  <div class="modal">
+    <h2>Modal Title</h2>
+    <p>This is a modal</p>
+    <button>Close</button>
+  </div>
+</div>
+
+</body>
+</html>

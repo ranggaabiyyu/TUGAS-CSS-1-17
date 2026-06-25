@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>lesson 7 rangga</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    padding: 30px;
+  }
+
+  .item {
+    margin-bottom: 30px;
+  }
+
+  /* 7a - 7c */
+  .bersiaplah1{
+      width: 200px;
+      height: 130px;
+      border-radius: 15px;
+      object-fit: cover;
+  }
+  .bersiaplah2{
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+  }
+  .bersiaplah3{
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      object-fit: cover;
+  }
+
+  /* 7d */
+  .input-7d {
+    width: 300px;
+    padding: 10px 14px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    font-size: 14px;
+    outline: none;
+  }
+
+  /* 7e */
+  .input-7e {
+    width: 350px;
+    padding: 12px 16px;
+    border: none;
+    border-radius: 24px;
+    font-size: 14px;
+    outline: none;
+    box-shadow: 0 1px 6px rgba(0,0,0,0.3);
+  }
+
+  /* 7f */
+  .linkedin-box {
+    width: 280px;
+    border: 1px solid #ddd;
+    padding: 16px;
+    border-radius: 6px;
+  }
+  .linkedin-box label {
+    font-size: 12px;
+    display: block;
+    margin-bottom: 4px;
+  }
+  .linkedin-box input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #767676;
+    border-radius: 4px;
+    margin-bottom: 8px;
+    box-sizing: border-box;
+    font-size: 14px;
+  }
+  .linkedin-box .terms {
+    font-size: 11px;
+    color: #666;
+    margin-bottom: 12px;
+  }
+  .linkedin-box .terms a {
+    color: #0a66c2;
+    text-decoration: none;
+  }
+  .linkedin-box button {
+    width: 100%;
+    background: #0a66c2;
+    color: white;
+    border: none;
+    border-radius: 24px;
+    padding: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+  /* 7g */
+  .twitter-box {
+    width: 420px;
+    border: 1px solid #ddd;
+    padding: 14px 16px;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .twitter-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #2e8b6e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+  .twitter-box input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    color: #555;
+  }
+  .twitter-box button {
+    background: #1d9bf0;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 8px 18px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+    flex-shrink: 0;
+  }
+</style>
+</head>
+<body>
+
+  <div class="item">
+    <img class="bersiaplah1" src="bersiaplah.jpg" alt="image">
+  </div>
+
+  <div class="item">
+    <img class="bersiaplah2" src="bersiaplah.jpg" alt="image">
+  </div>
+
+  <div class="item">
+    <img class="bersiaplah3" src="bersiaplah.jpg" alt="image">
+  </div>
+
+  <div class="item">
+    <input class="input-7d" type="text" placeholder="Search">
+  </div>
+
+  <div class="item">
+    <input class="input-7e" type="text" placeholder="Search Google or type a URL">
+  </div>
+
+  <div class="item">
+    <div class="linkedin-box">
+      <label>Email</label>
+      <input type="text">
+      <div class="terms">
+        By clicking Agree &amp; Join, you agree to the <a href="https://www.linkedin.com/pulse/what-privacy-security-why-important-switchtocyber-n04wc">Privacy Policy</a>.
+      </div>
+      <button>Agree &amp; Join</button>
+    </div>
+  </div>
+
+  <div class="item">
+    <div class="twitter-box">
+      <div class="twitter-avatar">🐱</div>
+      <input type="text" placeholder="What's happening?">
+      <button>Tweet</button>
+    </div>
+  </div>
+
+</body>
+</html>
